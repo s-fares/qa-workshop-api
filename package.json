@@ -1,0 +1,17 @@
+{
+  "name": "qa-api-workshop",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node api/server.mjs",
+    "test:postman": "node scripts/run-api-suite.mjs newman",
+    "test:karate": "node scripts/run-api-suite.mjs karate",
+    "test:karate:online": "node scripts/run-api-suite.mjs karate --online",
+    "test": "node scripts/run-api-suite.mjs all",
+    "setup:postman": "npm --prefix postman ci"
+  }
+}
