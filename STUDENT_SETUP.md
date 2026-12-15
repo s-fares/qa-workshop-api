@@ -83,11 +83,11 @@ before the session.
 
 ## 3. Get the project and prepare dependencies
 
-Use the repository URL provided by your instructor. Replace `REPOSITORY_URL`
-in this command with that URL:
+Clone the [workshop repository](https://github.com/s-fares/qa-workshop-api)
+into a folder named `api-workshop` so the paths in these guides match:
 
 ```bash
-git clone "REPOSITORY_URL" api-workshop
+git clone https://github.com/s-fares/qa-workshop-api.git api-workshop
 cd api-workshop
 ```
 
